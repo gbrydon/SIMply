@@ -225,7 +225,7 @@ class Renderer:
     def shadow(scene: _RS, camera: _Cam, sf=1, n_shad=1, e=5e-4, lim: _Lims = None) \
             -> Union[np.ndarray, List[np.ndarray]]:
         """ For the given renderable scene and camera, this function renders an image (or images) showing any regions
-        of the scene that are in shadow from the scenes light source (or light sources).
+        of the scene that are in shadow from the scene's light source (or light sources).
 
         :param scene: the scene
         :param camera: the camera
