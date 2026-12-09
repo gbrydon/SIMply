@@ -75,7 +75,7 @@ def renderMesh1(display=True):
 
     Things demonstrated in this example:
         - loading a mesh from an .obj
-        - defining a renderable object from a mesh, a brdf and a texture image
+        - defining a renderable object from a mesh, a textured brdf and a texture image
         - defining a renderable scene with a renderable object and a light
         - defining a pinhole camera; adjusting the camera's pose; adjusting camera parameters
         - rendering a digital image, texture image and depth image of a scene
@@ -140,7 +140,7 @@ def renderMesh2(display=True):
 
     Things demonstrated in this example:
         - loading a mesh from an .obj
-        - defining a renderable object from a mesh, a brdf and a texture image (using planetocentric textures)
+        - defining a renderable object from a mesh, a textured brdf and a texture image (using planetocentric textures)
         - defining a renderable scene with a renderable object and a light
         - defining a pinhole camera; adjusting the camera's pose; adjusting camera parameters
         - rendering a digital image and texture image
