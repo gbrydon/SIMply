@@ -27,12 +27,15 @@ In both cases, it is also necessary to ensure the following dependencies are ins
 ## Software Paper
 SIMply has an accompanying peer-reviewed journal [paper](https://doi.org/10.34133/space.0319) describing its capabilities, showcasing example simulations, and providing validation/verification of SIMply's physical accuracy. The paper, published in the journal Space: Science & Technology, is accessible [here](https://doi.org/10.34133/space.0319).
 
-If citing this software, please use the above paper.
+When citing this software, please use the above paper.
 
-SIMply is supporting a number of research [projects](https://spaceborneplanetaryimaging.com/).
+### Applications & Other Literature
+SIMply is supporting a range of research and projects, including:
+- [Brydon & Persaud 2026](https://doi.org/10.1007/s11214-026-01337-z)
+- [De Almeida et al. 2026](https://doi.org/10.48550/arXiv.2604.13235)
 
 ## Usage
-See the [examples.py]('examples/examples.py) file for simple examples of how to set up and run image simulations. More detailed examples and user guides will be released in the near future.
+See the [examples.py](examples/examples.py) file for simple examples of how to set up and run image simulations. See also the [user guide](SIMply_user_guide_v1.0.pdf).
 
 ## Example Outputs
 ### Comet 67P
@@ -43,7 +46,7 @@ See the [examples.py]('examples/examples.py) file for simple examples of how to 
 ![RPO vid](examples/example_outputs/RPO.gif)
 
 ## Contact
-Want to work together? Require support integrating SIMply's capabilities into a project? Have other enquiries? Contact the developer [here](mailto:george.brydon@glasgow.ac.uk).
+Want to work together? Require support integrating SIMply's capabilities into a project? Have other enquiries? Contact the developer [here](mailto:george@chameleonspace.co.uk).
 
 Currently, pull requests will be considered for minor changes/bug fixes only.
 
